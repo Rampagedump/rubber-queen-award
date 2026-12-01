@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="고무여왕 신다빈의 실장님 표창 수상을 축하합니다! 말랑한 동료 일동">
+<meta property="og:title" content="고무여왕 신다빈, 실장님 표창 수상을 축하합니다!">
+<meta property="og:description" content="말랑한 동료 일동이 보내는 뽀잉뽀잉 축하 페이지">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FF5A92">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M14 50 L10 18 L24 30 L32 10 L40 30 L54 18 L50 50 Z' fill='%23FFC533' stroke='%232A1838' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='40' r='5' fill='%23FF5A92'/%3E%3C/svg%3E">
+<style>
+:root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+html, body { margin: 0; }
+body { font-size: 14px; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+</style>
+<title>고무여왕 수상 축하</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&family=Nanum+Myeongjo:wght@400;800&display=swap">
+<style>
+/* Layout: one poster column. 화환 리본 hero → running track stage → parody 표창장. Sticker look: ink outlines, offset shadows. */
+:root {
+  --sky: #E4EEFF;
+  --blush: #FFE1EC;
+  --ink: #2A1838;
+  --ink-soft: #5E4A73;
+  --pink: #FF5A92;
+  --pink-deep: #C9285F;
+  --gold: #FFC533;
+  --gold-deep: #A86F00;
+  --violet: #7B3FF2;
+  --paper: #FFFCF3;
+  --white: #FFFFFF;
+  --track: #EC7A5E;
+  --track-line: #FFF3EA;
+  --f-display: "Jua", "Gowun Dodum", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --f-body: "Gowun Dodum", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --f-cert: "Nanum Myeongjo", "AppleMyungjo", "Batang", serif;
+  color-scheme: light;
+}
+body {
+  background: linear-gradient(180deg, var(--sky) 0%, var(--blush) 100%);
+  background-color: var(--sky);
+  color: var(--ink);
+  font-family: var(--f-body);
+  overflow-x: hidden;
+  min-height: 100%;
+}
+.page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 24px 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* ---------- hero ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: clamp(8px, 2vw, 24px);
+  align-items: start;
+}
+.ribbon {
+  writing-mode: vertical-rl;
+  font-family: var(--f-display);
+  font-size: clamp(13px, 2.1vw, 20px);
+  letter-spacing: .25em;
+  color: var(--gold);
+  background: var(--pink-deep);
+  padding: 16px clamp(5px, 1vw, 10px) 34px;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 16px), 0 100%);
+  transform-origin: 50% 0;
+  animation: sway 2.8s ease-in-out infinite alternate;
+}
+.ribbon.r { animation-delay: -1.4s; }
+@keyframes sway { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+
+.headline { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px; min-width: 0; }
+.flash {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--f-display); font-size: 15px; letter-spacing: .08em;
+  background: var(--ink); color: var(--white);
+  padding: 5px 14px 4px; border-radius: 999px;
+}
+.flash i { width: 9px; height: 9px; border-radius: 50%; background: var(--pink); animation: blinkdot 1s steps(2) infinite; }
+@keyframes blinkdot { 50% { opacity: .15; } }
+
+h1 { margin: 0; font-weight: 400; display: flex; flex-direction: column; align-items: center; gap: 6px; text-wrap: balance; }
+.name {
+  font-family: var(--f-display);
+  font-size: clamp(40px, 9.4vw, 94px);
+  line-height: 1.1;
+  color: var(--pink);
+  white-space: nowrap;
+  text-shadow:
+    3px 0 0 var(--ink), -3px 0 0 var(--ink), 0 3px 0 var(--ink), 0 -3px 0 var(--ink),
+    2px 2px 0 var(--ink), -2px -2px 0 var(--ink), 2px -2px 0 var(--ink), -2px 2px 0 var(--ink),
+    0 8px 0 var(--ink);
+}
+.name .ch { display: inline-block; transform-origin: 50% 90%; animation: jelly 2.8s ease-in-out infinite; animation-delay: calc(var(--i) * .11s); cursor: default; }
+.name .sp { display: inline-block; width: .28em; }
+.name .ch.rub { animation: rubber .8s ease-out; }
+.name .of { font-size: .45em; color: var(--ink); text-shadow: none; margin-left: .05em; }
+@keyframes jelly {
+  0%, 58%, 100% { transform: translateY(0) scale(1, 1); }
+  68% { transform: translateY(-14px) scale(.9, 1.12); }
+  78% { transform: translateY(0) scale(1.16, .84); }
+  88% { transform: translateY(0) scale(.95, 1.05); }
+}
+@keyframes rubber {
+  0% { transform: scale(1, 1); }
+  30% { transform: scale(1.4, .66); }
+  42% { transform: scale(.68, 1.34); }
+  55% { transform: scale(1.2, .84); }
+  68% { transform: scale(.9, 1.08); }
+  80% { transform: scale(1.05, .96); }
+  100% { transform: scale(1, 1); }
+}
+.line2 { font-family: var(--f-display); font-size: clamp(22px, 4.4vw, 38px); color: var(--ink); }
+.line3 {
+  font-family: var(--f-display);
+  font-size: clamp(34px, 7.2vw, 66px);
+  line-height: 1.15;
+  background: var(--gold);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  padding: .06em .55em 0;
+  box-shadow: 0 6px 0 var(--ink);
+  transform: rotate(-3deg);
+  animation: stamp 2.8s ease-in-out infinite;
+}
+@keyframes stamp { 0%, 100% { transform: rotate(-3deg) scale(1); } 50% { transform: rotate(2deg) scale(1.04); } }
+
+/* ---------- stage ---------- */
+.stage {
+  position: relative;
+  height: clamp(290px, 46vw, 390px);
+  border: 3px solid var(--ink);
+  border-radius: 28px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #CADFFF 0%, #F5F9FF 70%);
+  box-shadow: 0 6px 0 var(--ink);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.bunting { position: absolute; top: 0; left: 0; right: 0; height: 34px; display: flex; justify-content: space-around; pointer-events: none; z-index: 2; }
+.bunting::before { content: ""; position: absolute; left: 0; right: 0; top: 4px; height: 2px; background: var(--ink); }
+.bunting span {
+  width: 24px; height: 28px; margin-top: 5px;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform-origin: 50% 0;
+  animation: flag 1.4s ease-in-out infinite alternate;
+  animation-delay: calc(var(--i) * -.23s);
+}
+@keyframes flag { from { transform: rotate(-9deg); } to { transform: rotate(9deg); } }
+
+.cloud { position: absolute; width: 90px; height: 28px; background: var(--white); border-radius: 999px; opacity: .9; animation: drift 38s linear infinite; pointer-events: none; }
+.cloud::before, .cloud::after { content: ""; position: absolute; background: var(--white); border-radius: 50%; }
+.cloud::before { width: 40px; height: 40px; left: 14px; top: -20px; }
+.cloud::after { width: 30px; height: 30px; left: 46px; top: -13px; }
+.cloud.c1 { top: 70px; left: -120px; }
+.cloud.c2 { top: 116px; left: -120px; transform: scale(.7); animation-duration: 52s; animation-delay: -26s; }
+@keyframes drift { from { translate: 0 0; } to { translate: calc(100vw + 260px) 0; } }
+
+.hint {
+  position: absolute; top: 46px; left: 14px; z-index: 2;
+  font-family: var(--f-display); font-size: 14px;
+  background: var(--white); color: var(--ink-soft);
+  border: 2px solid var(--ink); border-radius: 999px;
+  padding: 4px 12px 2px;
+  pointer-events: none;
+}
+.track {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 66px;
+  background: repeating-linear-gradient(180deg, var(--track-line) 0 2px, var(--track) 2px 22px);
+  border-top: 3px solid var(--ink);
+}
+.track b {
+  position: absolute; right: 14px; bottom: 8px;
+  font-family: var(--f-display); font-weight: 400; font-size: 13px; letter-spacing: .1em;
+  color: var(--track-line); opacity: .9;
+}
+
+.runner { position: absolute; left: 0; bottom: 26px; z-index: 3; will-change: transform; }
+.flip { display: flex; align-items: flex-end; gap: 4px; }
+.ducks { display: flex; align-items: flex-end; gap: 2px; margin-bottom: 2px; }
+.duck {
+  appearance: none; border: 0; background: none; padding: 0; margin: 0; cursor: pointer;
+  width: clamp(32px, 6vw, 48px); color: var(--pink);
+}
+.duck:nth-child(1) { width: clamp(26px, 4.6vw, 38px); color: var(--violet); }
+.duck:nth-child(2) { color: #2BB6F0; }
+.duck svg { display: block; width: 100%; height: auto; overflow: visible; transform-origin: 50% 100%; animation: waddle .34s ease-in-out infinite alternate; }
+.duck:nth-child(2) svg { animation-delay: -.11s; }
+.duck:nth-child(3) svg { animation-delay: -.22s; }
+.duck.hop { animation: duckhop .55s cubic-bezier(.3, .7, .4, 1); }
+@keyframes waddle { from { transform: rotate(-9deg) translateY(0); } to { transform: rotate(9deg) translateY(-3px); } }
+@keyframes duckhop { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-38px) rotate(-12deg); } }
+
+.queen-slot { position: relative; width: clamp(110px, 23vw, 164px); }
+.queen-wrap { position: relative; z-index: 1; will-change: transform; border-radius: 30px; }
+.queen-wrap:focus-visible { outline: 3px dashed var(--violet); outline-offset: 4px; }
+.squish { transform-origin: 50% 100%; }
+.squish.boing { animation: boing .75s ease-out; }
+.squish.land { animation: land .32s ease-out; }
+@keyframes boing {
+  0% { transform: scale(1, 1); }
+  14% { transform: scale(.7, 1.4); }
+  34% { transform: scale(1.26, .78); }
+  54% { transform: scale(.9, 1.12); }
+  74% { transform: scale(1.05, .96); }
+  100% { transform: scale(1, 1); }
+}
+@keyframes land { 0% { transform: scale(1.32, .7); } 55% { transform: scale(.92, 1.08); } 100% { transform: scale(1, 1); } }
+.queen-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.shadow { position: absolute; left: 20%; right: 20%; bottom: -5px; height: 12px; border-radius: 50%; background: rgba(42, 24, 56, .25); }
+
+/* queen parts (SVG user units) */
+.bob { transform-origin: 108px 240px; animation: bob .34s ease-in-out infinite alternate; }
+@keyframes bob { from { transform: translateY(0) scale(1.03, .97); } to { transform: translateY(-8px) scale(.97, 1.03); } }
+.leg-f { transform-origin: 122px 194px; animation: legA .34s ease-in-out infinite alternate; }
+.leg-b { transform-origin: 94px 194px; animation: legB .34s ease-in-out infinite alternate; }
+@keyframes legA { from { transform: rotate(-30deg); } to { transform: rotate(30deg); } }
+@keyframes legB { from { transform: rotate(30deg); } to { transform: rotate(-30deg); } }
+.arm-f { transform-origin: 138px 118px; animation: armF .34s ease-in-out infinite alternate; }
+.arm-b { transform-origin: 78px 118px; animation: armB .34s ease-in-out infinite alternate; }
+@keyframes armF { from { transform: rotate(-14deg); } to { transform: rotate(20deg); } }
+@keyframes armB { from { transform: rotate(10deg); } to { transform: rotate(-16deg); } }
+.tail-l { transform-origin: 70px 72px; animation: tailL .34s ease-in-out infinite alternate; }
+.tail-r { transform-origin: 146px 72px; animation: tailR .34s ease-in-out infinite alternate; }
+@keyframes tailL { from { transform: rotate(-10deg); } to { transform: rotate(14deg); } }
+@keyframes tailR { from { transform: rotate(10deg); } to { transform: rotate(-14deg); } }
+.air .tail-l { animation: none; transform: rotate(48deg); }
+.air .tail-r { animation: none; transform: rotate(-48deg); }
+.crown { transform-origin: 108px 40px; animation: crown .68s ease-in-out infinite; }
+@keyframes crown { 0%, 100% { transform: rotate(7deg); } 50% { transform: rotate(-9deg) translateY(-3px); } }
+.blink { transform-origin: 110px 80px; animation: blink 3.4s infinite; }
+@keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+.eyes-happy { display: none; }
+.air .eyes-happy { display: inline; }
+.air .eyes-open { display: none; }
+.air .leg-f { animation: none; transform: rotate(-40deg); }
+.air .leg-b { animation: none; transform: rotate(35deg); }
+.air .arm-f { animation: none; transform: rotate(-34deg); }
+.air .arm-b { animation: none; transform: rotate(22deg); }
+
+.bubble-pos { position: absolute; bottom: 100%; right: 0; z-index: 4; pointer-events: none; }
+.runner.left .bubble-pos { right: auto; left: 0; }
+.bubble {
+  position: relative;
+  font-family: var(--f-display); font-size: clamp(14px, 1.9vw, 17px);
+  white-space: nowrap;
+  background: var(--white); color: var(--ink);
+  border: 3px solid var(--ink); border-radius: 16px;
+  padding: 6px 12px 3px;
+  margin-bottom: 8px;
+  opacity: 0;
+  transform: scale(.3) translateY(14px);
+  transform-origin: 85% 100%;
+  transition: opacity .15s, transform .22s cubic-bezier(.3, 1.7, .5, 1);
+}
+.runner.left .bubble { transform-origin: 15% 100%; }
+.bubble.show { opacity: 1; transform: none; }
+.bubble::after {
+  content: ""; position: absolute; bottom: -9px; right: 24%;
+  width: 12px; height: 12px; background: var(--white);
+  border-right: 3px solid var(--ink); border-bottom: 3px solid var(--ink);
+  transform: rotate(45deg);
+}
+.runner.left .bubble::after { right: auto; left: 24%; }
+
+.pop {
+  position: absolute; z-index: 5; pointer-events: none;
+  font-family: var(--f-display); font-size: clamp(22px, 3.4vw, 32px);
+  color: var(--pink);
+  text-shadow: 2px 0 0 var(--ink), -2px 0 0 var(--ink), 0 2px 0 var(--ink), 0 -2px 0 var(--ink), 0 4px 0 var(--ink);
+  translate: -50% -50%;
+  animation: popup 1s ease-out forwards;
+  white-space: nowrap;
+}
+@keyframes popup {
+  0% { transform: scale(.3) rotate(-10deg); opacity: 0; }
+  18% { transform: scale(1.25) rotate(6deg); opacity: 1; }
+  32% { transform: scale(.95) rotate(-3deg); }
+  100% { transform: translateY(-70px) scale(1) rotate(0); opacity: 0; }
+}
+
+/* ---------- controls ---------- */
+.controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; margin-top: -6px; }
+.btn {
+  font-family: var(--f-display); font-size: 19px;
+  border: 3px solid var(--ink); border-radius: 999px;
+  padding: 10px 22px 7px;
+  box-shadow: 0 5px 0 var(--ink);
+  cursor: pointer;
+  display: inline-flex; align-items: center; gap: 10px;
+  transition: transform .08s, box-shadow .08s;
+}
+.btn:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--ink); }
+.btn:focus-visible { outline: 3px dashed var(--violet); outline-offset: 4px; }
+.btn-cheer { background: var(--gold); color: var(--ink); }
+.btn-cheer .count {
+  font-variant-numeric: tabular-nums;
+  background: var(--pink-deep); color: var(--white);
+  border-radius: 999px; padding: 2px 10px 0; font-size: 16px; min-width: 1.6em; text-align: center;
+}
+.btn-sound { background: var(--white); color: var(--ink-soft); font-size: 16px; padding: 8px 16px 5px; }
+
+/* ---------- certificate ---------- */
+.cert {
+  width: 100%; max-width: 700px; margin: 12px auto 0; box-sizing: border-box;
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 0 6px 0 var(--ink);
+  padding: clamp(10px, 2.4vw, 18px);
+  transform: rotate(-.8deg);
+  position: relative;
+}
+.cert-frame {
+  border: 6px double var(--gold-deep);
+  padding: clamp(22px, 5vw, 48px) clamp(18px, 5vw, 52px);
+  font-family: var(--f-cert);
+  display: flex; flex-direction: column; gap: 20px;
+}
+.cert-no { margin: 0; font-size: 14px; color: var(--ink-soft); }
+.cert-title { margin: 0; text-align: center; font-size: clamp(36px, 7vw, 54px); font-weight: 800; letter-spacing: .45em; padding-left: .45em; }
+.cert-fields { margin: 0; display: flex; flex-direction: column; gap: 6px; align-self: flex-end; font-size: 17px; }
+.cert-fields div { display: flex; gap: 14px; }
+.cert-fields dt { color: var(--ink-soft); }
+.cert-fields dd { margin: 0; font-weight: 800; }
+.cert-body { margin: 0; font-size: clamp(16px, 2.2vw, 18px); line-height: 2.05; word-break: keep-all; max-width: 34em; }
+.cert-date { margin: 0; text-align: center; font-size: 17px; letter-spacing: .08em; }
+.cert-sign { display: flex; justify-content: center; align-items: center; gap: 18px; font-size: clamp(22px, 3.6vw, 28px); font-weight: 800; letter-spacing: .3em; }
+.seal {
+  display: grid; grid-template-columns: 1fr 1fr; width: 58px; height: 58px;
+  border: 3px solid #D7263D; border-radius: 6px; color: #D7263D;
+  font-size: 20px; font-weight: 800; letter-spacing: 0; line-height: 1;
+  place-items: center; padding: 3px; box-sizing: border-box;
+  transform: rotate(-9deg); opacity: .85; margin-left: -34px;
+}
+.seal i { font-style: normal; }
+.cert-duck { position: absolute; width: 64px; right: -14px; top: -26px; color: var(--pink); transform: rotate(14deg); }
+.cert-duck svg { display: block; width: 100%; height: auto; overflow: visible; }
+
+.signoff { margin: 0; text-align: center; font-family: var(--f-display); font-size: 18px; color: var(--ink-soft); }
+
+#confetti { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 50; }
+
+@media (max-width: 560px) {
+  .duck:nth-child(1) { display: none; }
+  .hint { font-size: 12px; }
+  .cert-duck { width: 48px; right: -6px; top: -20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .bubble { transition: none; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="duck" viewBox="0 -4 66 60">
+    <path d="M7 34 L2 21 L17 29 Z" fill="#F5B800" stroke="#2A1838" stroke-width="2.5" stroke-linejoin="round"/>
+    <ellipse cx="28" cy="40" rx="22" ry="13" fill="#FFD43B" stroke="#2A1838" stroke-width="2.5"/>
+    <circle cx="42" cy="23" r="11" fill="#FFD43B" stroke="#2A1838" stroke-width="2.5"/>
+    <path d="M51 23 q12 0 12 4 q-6 4 -13 1 z" fill="#FF8A1F" stroke="#2A1838" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="45" cy="20" r="2.3" fill="#2A1838"/>
+    <circle cx="41" cy="28" r="2.6" fill="#FF8FB1" opacity=".8"/>
+    <path d="M15 38 q11 -9 22 0 q-11 9 -22 0 z" fill="#F5B800" stroke="#2A1838" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M35 14 L41 0 L49 13 Z" fill="currentColor" stroke="#2A1838" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="41" cy="0" r="3" fill="#FFC533" stroke="#2A1838" stroke-width="2"/>
+  </symbol>
+</svg>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<main class="page">
+  <header class="hero">
+    <div class="ribbon l" aria-hidden="true">말랑한 동료 일동</div>
+    <div class="headline">
+      <span class="flash"><i></i>말랑말랑 특보</span>
+      <h1>
+        <span class="name" id="name" aria-label="고무여왕 신다빈의"><span class="ch" style="--i:0">고</span><span class="ch" style="--i:1">무</span><span class="ch" style="--i:2">여</span><span class="ch" style="--i:3">왕</span><span class="sp"></span><span class="ch" style="--i:4">신</span><span class="ch" style="--i:5">다</span><span class="ch" style="--i:6">빈</span><span class="of">의</span></span>
+        <span class="line2">실장님 표창 수상을</span>
+        <span class="line3">축하합니다!</span>
+      </h1>
+    </div>
+    <div class="ribbon r" aria-hidden="true">祝 實長 表彰 受賞</div>
+  </header>
+
+  <section class="stage" id="stage" aria-label="고무여왕이 신나서 뛰어다니는 무대">
+    <div class="bunting" id="bunting"></div>
+    <div class="cloud c1"></div>
+    <div class="cloud c2"></div>
+    <span class="hint">여왕님을 톡! 눌러보세요</span>
+    <div class="track"><b>고무여왕 전용 트랙</b></div>
+
+    <div class="runner" id="runner">
+      <div class="bubble-pos" id="bubblePos"><div class="bubble" id="bubble" role="status">제가요?! 진짜요?!</div></div>
+      <div class="flip" id="flip">
+        <div class="ducks">
+          <button class="duck" type="button" aria-label="러버덕 꽥"><svg><use href="#duck"/></svg></button>
+          <button class="duck" type="button" aria-label="러버덕 꽥"><svg><use href="#duck"/></svg></button>
+          <button class="duck" type="button" aria-label="러버덕 꽥"><svg><use href="#duck"/></svg></button>
+        </div>
+        <div class="queen-slot" id="slot">
+          <div class="shadow" id="shadow"></div>
+          <div class="queen-wrap" id="qwrap" tabindex="0" role="button" aria-label="고무여왕 뽀잉 점프시키기">
+            <div class="squish" id="squish">
+              <svg class="queen-svg" viewBox="0 0 200 248" aria-hidden="true">
+                <defs>
+                  <radialGradient id="qRing" cx="38%" cy="22%" r="90%">
+                    <stop offset="0" stop-color="#FFD3E2"/>
+                    <stop offset=".45" stop-color="#FF86AF"/>
+                    <stop offset="1" stop-color="#D8386E"/>
+                  </radialGradient>
+                  <linearGradient id="qGold" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#FFE68A"/>
+                    <stop offset="1" stop-color="#F2A60C"/>
+                  </linearGradient>
+                  <clipPath id="qTorso">
+                    <ellipse cx="108" cy="116" rx="34" ry="12"/>
+                    <ellipse cx="108" cy="134" rx="40" ry="13"/>
+                    <ellipse cx="108" cy="153" rx="42" ry="14"/>
+                    <ellipse cx="108" cy="172" rx="38" ry="13"/>
+                  </clipPath>
+                </defs>
+
+                <!-- legs: stacked rubber rings + red Mary Janes -->
+                <g class="leg leg-b">
+                  <ellipse cx="94" cy="204" rx="13" ry="8" fill="url(#qRing)" stroke="#2A1838" stroke-width="3"/>
+                  <ellipse cx="93" cy="218" rx="12" ry="7.5" fill="url(#qRing)" stroke="#2A1838" stroke-width="3"/>
+                  <path d="M78 240 q0 -15 15 -15 q17 0 18 15 z" fill="#E0115F" stroke="#2A1838" stroke-width="3" stroke-linejoin="round"/>
+                  <path d="M86 228 l12 0" stroke="#2A1838" stroke-width="2.5" stroke-linecap="round"/>
+                </g>
+                <g class="leg leg-f">
+                  <ellipse cx="122" cy="204" rx="13" ry="8" fill="url(#qRing)" stroke="#2A1838" stroke-width="3"/>
+                  <ellipse cx="123" cy="218" rx="12" ry="7.5" fill="url(#qRing)" stroke="#2A1838" stroke-width="3"/>
+                  <path d="M108 240 q0 -15 16 -15 q18 0 19 15 z" fill="#E0115F" stroke="#2A1838" stroke-width="3" stroke-linejoin="round"/>
+                  <path d="M117 228 l13 0" stroke="#2A1838" stroke-width="2.5" stroke-linecap="round"/>
+                </g>
+
+                <g class="bob">
+                  <!-- back arm raising the trophy -->
+                  <g class="arm arm-b">
+                    <ellipse cx="68" cy="108" rx="10" ry="7.5" transform="rotate(-51 68 108)" fill="url(#qRing)" stroke="#2A1838" stroke-width="3"/>
+                    <ellipse cx="58" cy="100" rx="9.5" ry="7" transform="rotate(-51 58 100)" fill="url(#qRing)" stroke="#2A1838" stroke-width="3"/>
+                    <ellipse cx="49" cy="93" rx="9" ry="6.5" transform="rotate(-51 49 93)" fill="url(#qRing)" stroke="#2A1838" stroke-width="3"/>
+                    <path d="M24 56 q-8 0 -7 8 q1 7 9 7" fill="none" stroke="#2A1838" stroke-width="3"/>
+                    <path d="M52 56 q8 0 7 8 q-1 7 -9 7" fill="none" stroke="#2A1838" stroke-width="3"/>
+                    <path d="M24 50 h28 v6 q0 15 -14 18 q-14 -3 -14 -18 z" fill="url(#qGold)" stroke="#2A1838" stroke-width="3" stroke-linejoin="round"/>
+                    <path d="M38 54 l2 4.5 l5 .5 l-3.8 3.2 l1.2 4.8 l-4.4 -2.6 l-4.4 2.6 l1.2 -4.8 l-3.8 -3.2 l5 -.5 z" fill="#FFF6D0"/>
+                    <rect x="33" y="73" width="10" height="6" fill="#F2A60C" stroke="#2A1838" stroke-width="2.5"/>
+                    <ellipse cx="38" cy="85" rx="10" ry="9" fill="#E0115F" stroke="#2A1838" stroke-width="3"/>
+                    <ellipse cx="43.5" cy="89.5" rx="8" ry="3.5" transform="rotate(-51 43.5 89.5)" fill="#FFC533" stroke="#2A1838" stroke-width="2.2"/>
+                  </g>
+
+                  <!-- tutu -->
+                  <path d="M70 180 Q108 170 146 180 L154 198 q-5.75 7 -11.5 0 q-5.75 7 -11.5 0 q-5.75 7 -11.5 0 q-5.75 7 -11.5 0 q-5.75 7 -11.5 0 q-5.75 7 -11.5 0 q-5.75 7 -11.5 0 q-5.75 7 -11.5 0 Z" fill="#9B5CFF" stroke="#2A1838" stroke-width="3" stroke-linejoin="round"/>
+
+                  <!-- stacked rubber torso rings, bottom first -->
+                  <ellipse cx="108" cy="172" rx="38" ry="13" fill="url(#qRing)" stroke="#2A1838" stroke-width="3"/>
+                  <path d="M86 176 q12 -4 24 -4" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+                  <ellipse cx="108" cy="153" rx="42" ry="14" fill="url(#qRing)" stroke="#2A1838" stroke-width="3"/>
+                  <path d="M83 156 q13 -4 27 -4" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+                  <ellipse cx="108" cy="134" rx="40" ry="13" fill="url(#qRing)" stroke="#2A1838" stroke-width="3"/>
+                  <path d="M85 137 q12 -4 26 -4" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+                  <ellipse cx="108" cy="116" rx="34" ry="12" fill="url(#qRing)" stroke="#2A1838" stroke-width="3"/>
+                  <path d="M90 119 q10 -4 22 -4" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+
+                  <!-- pageant sash -->
+                  <g clip-path="url(#qTorso)">
+                    <path d="M72 116 L146 178" stroke="#2A1838" stroke-width="21"/>
+                    <path d="M72 116 L146 178" stroke="#FFF3C4" stroke-width="15"/>
+                  </g>
+                  <text x="110" y="150" transform="rotate(40 110 147)" text-anchor="middle" font-family="Jua, sans-serif" font-size="10" fill="#B0244F">표창 수상자</text>
+
+                  <!-- pigtails (stacked like the body) -->
+                  <g class="tail-l">
+                    <circle cx="56" cy="120" r="7.5" fill="#5A3328" stroke="#2A1838" stroke-width="3"/>
+                    <circle cx="58" cy="104" r="9.5" fill="#5A3328" stroke="#2A1838" stroke-width="3"/>
+                    <circle cx="64" cy="86" r="11" fill="#5A3328" stroke="#2A1838" stroke-width="3"/>
+                  </g>
+                  <g class="tail-r">
+                    <circle cx="160" cy="120" r="7.5" fill="#5A3328" stroke="#2A1838" stroke-width="3"/>
+                    <circle cx="158" cy="104" r="9.5" fill="#5A3328" stroke="#2A1838" stroke-width="3"/>
+                    <circle cx="152" cy="86" r="11" fill="#5A3328" stroke="#2A1838" stroke-width="3"/>
+                  </g>
+
+                  <!-- head -->
+                  <circle cx="108" cy="68" r="38" fill="#5A3328" stroke="#2A1838" stroke-width="3"/>
+                  <ellipse cx="108" cy="78" rx="31" ry="29" fill="#FFE2CF" stroke="#2A1838" stroke-width="3"/>
+                  <path d="M73 72 Q72 34 108 32 Q144 34 143 72 Q136 56 124 59 Q116 48 106 58 Q92 50 83 63 Q78 65 73 72 Z" fill="#5A3328" stroke="#2A1838" stroke-width="2.5" stroke-linejoin="round"/>
+                  <path d="M86 44 q8 -6 16 -6" fill="none" stroke="#8C5A48" stroke-width="3" stroke-linecap="round"/>
+
+                  <!-- bows on the pigtails -->
+                  <g fill="#FF2E6A" stroke="#2A1838" stroke-width="2" stroke-linejoin="round">
+                    <path d="M70 72 L58 64 L59 80 Z"/><path d="M70 72 L82 64 L81 80 Z"/><circle cx="70" cy="72" r="3.5"/>
+                    <path d="M146 72 L134 64 L135 80 Z"/><path d="M146 72 L158 64 L157 80 Z"/><circle cx="146" cy="72" r="3.5"/>
+                  </g>
+
+                  <!-- face -->
+                  <g class="eyes-open"><g class="blink">
+                    <ellipse cx="99" cy="80" rx="4.5" ry="6.5" fill="#2A1838"/>
+                    <ellipse cx="121" cy="80" rx="4.5" ry="6.5" fill="#2A1838"/>
+                    <circle cx="100.5" cy="77" r="1.9" fill="#FFFFFF"/>
+                    <circle cx="122.5" cy="77" r="1.9" fill="#FFFFFF"/>
+                    <path d="M95 76 l-4 -3 M125 76 l4 -3" stroke="#2A1838" stroke-width="2.2" stroke-linecap="round"/>
+                  </g></g>
+                  <g class="eyes-happy" fill="none" stroke="#2A1838" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M94 76 l7 4 l-7 4"/>
+                    <path d="M126 76 l-7 4 l7 4"/>
+                  </g>
+                  <ellipse cx="90" cy="91" rx="6" ry="3.5" fill="#FF5A8A" opacity=".5"/>
+                  <ellipse cx="130" cy="91" rx="6" ry="3.5" fill="#FF5A8A" opacity=".5"/>
+                  <path d="M104 90 Q110 102 116 90 Z" fill="#7A1238" stroke="#2A1838" stroke-width="2.2" stroke-linejoin="round"/>
+                  <ellipse cx="110" cy="95.5" rx="3.2" ry="1.8" fill="#FF8FB1"/>
+
+                  <!-- front arm waving, rubber glove -->
+                  <g class="arm arm-f">
+                    <ellipse cx="148" cy="109" rx="10" ry="7.5" transform="rotate(45 148 109)" fill="url(#qRing)" stroke="#2A1838" stroke-width="3"/>
+                    <ellipse cx="157" cy="100" rx="9.5" ry="7" transform="rotate(45 157 100)" fill="url(#qRing)" stroke="#2A1838" stroke-width="3"/>
+                    <ellipse cx="166" cy="91" rx="9" ry="6.5" transform="rotate(45 166 91)" fill="url(#qRing)" stroke="#2A1838" stroke-width="3"/>
+                    <ellipse cx="168" cy="74" rx="4.5" ry="6.5" transform="rotate(-25 168 74)" fill="#E0115F" stroke="#2A1838" stroke-width="2.5"/>
+                    <ellipse cx="178" cy="76" rx="10.5" ry="11" fill="#E0115F" stroke="#2A1838" stroke-width="3"/>
+                    <ellipse cx="172" cy="85" rx="8" ry="3.5" transform="rotate(45 172 85)" fill="#FFC533" stroke="#2A1838" stroke-width="2.2"/>
+                  </g>
+
+                  <g class="crown">
+                    <path d="M86 40 L82 14 L97 27 L108 6 L119 27 L134 14 L130 40 Z" fill="url(#qGold)" stroke="#2A1838" stroke-width="3" stroke-linejoin="round"/>
+                    <circle cx="82" cy="13" r="4" fill="#FFC533" stroke="#2A1838" stroke-width="2.5"/>
+                    <circle cx="108" cy="5" r="4" fill="#FFC533" stroke="#2A1838" stroke-width="2.5"/>
+                    <circle cx="134" cy="13" r="4" fill="#FFC533" stroke="#2A1838" stroke-width="2.5"/>
+                    <circle cx="108" cy="31" r="4.5" fill="#FF2E6A" stroke="#2A1838" stroke-width="2"/>
+                    <circle cx="95" cy="34" r="3" fill="#45C4FF" stroke="#2A1838" stroke-width="2"/>
+                    <circle cx="121" cy="34" r="3" fill="#45C4FF" stroke="#2A1838" stroke-width="2"/>
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="controls">
+    <button class="btn btn-cheer" id="cheer" type="button">뽀잉 축하 보내기 <span class="count" id="count">0</span></button>
+    <button class="btn btn-sound" id="sound" type="button" aria-pressed="true">소리 켜짐</button>
+  </div>
+
+  <section class="cert" aria-label="표창장">
+    <span class="cert-duck" aria-hidden="true"><svg viewBox="0 -4 66 60"><use href="#duck"/></svg></span>
+    <div class="cert-frame">
+      <p class="cert-no">제 2026-고무-001호</p>
+      <h2 class="cert-title">표창장</h2>
+      <dl class="cert-fields">
+        <div><dt>성 명</dt><dd>신 다 빈</dd></div>
+        <div><dt>별 칭</dt><dd>고무여왕</dd></div>
+      </dl>
+      <p class="cert-body">위 사람은 평소 남다른 탄성과 복원력으로 맡은 바 업무에 임하였으며, 쏟아지는 일 앞에서 늘어날지언정 결코 끊어지지 않았고, 어떤 압박 속에서도 말랑한 웃음으로 제 모양을 되찾아 팀의 사기를 탱탱하게 끌어올렸기에 그 공로를 높이 치하하여 이 표창장을 드립니다.</p>
+      <p class="cert-date">2026년 12월</p>
+      <div class="cert-sign"><span>실 장</span><span class="seal" aria-hidden="true"><i>之</i><i>實</i><i>印</i><i>長</i></span></div>
+    </div>
+  </section>
+
+  <p class="signoff">말랑한 마음을 꾹꾹 담아, 동료 일동 드림</p>
+</main>
+
+<script>
+(() => {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = (s) => document.querySelector(s);
+  const stage = $('#stage'), runner = $('#runner'), flip = $('#flip'), slot = $('#slot');
+  const qwrap = $('#qwrap'), squish = $('#squish'), shadow = $('#shadow');
+  const bubble = $('#bubble'), bubblePos = $('#bubblePos');
+  const countEl = $('#count'), soundBtn = $('#sound');
+
+  const phrases = [
+    '제가요?! 진짜요?!',
+    '탄력 있게 일했을 뿐인데~',
+    '늘어나도 안 끊어져요!',
+    '실장님 감사합니다아~',
+    '뽀잉뽀잉~ 신난다!',
+    '고무고무 수상!!',
+    '회식은 제가… 아 아닙니다',
+    '말랑하게 받겠습니다!',
+    '오리들아 따라와~',
+  ];
+  const pops = ['뽀잉!', '뽀잉~', '말랑!', '탱탱!', '축하해요!', '고무고무!', '짝짝짝!'];
+  const confettiColors = ['#FF5A92', '#FFC533', '#7B3FF2', '#45C4FF', '#FFD43B', '#2ECC8F', '#FFFFFF'];
+
+  /* ---------- bunting ---------- */
+  const bunting = $('#bunting');
+  const flagColors = ['#FF5A92', '#FFC533', '#7B3FF2', '#45C4FF', '#2ECC8F'];
+  function buildBunting() {
+    const n = Math.max(6, Math.round(stage.clientWidth / 38));
+    bunting.innerHTML = '';
+    for (let i = 0; i < n; i++) {
+      const s = document.createElement('span');
+      s.style.setProperty('--i', i);
+      s.style.background = flagColors[i % flagColors.length];
+      bunting.appendChild(s);
+    }
+  }
+
+  /* ---------- name letters: rubber on hover/tap ---------- */
+  document.querySelectorAll('#name .ch').forEach((ch) => {
+    const rub = () => { ch.classList.remove('rub'); void ch.offsetWidth; ch.classList.add('rub'); };
+    ch.addEventListener('pointerenter', rub);
+    ch.addEventListener('animationend', (e) => { if (e.animationName === 'rubber') ch.classList.remove('rub'); });
+  });
+
+  /* ---------- sound ---------- */
+  let soundOn = true, ac = null;
+  function audio() {
+    if (!soundOn) return null;
+    try {
+      ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+      if (ac.state === 'suspended') ac.resume();
+      return ac;
+    } catch (e) { return null; }
+  }
+  function boingSound() {
+    const a = audio(); if (!a) return;
+    const t = a.currentTime;
+    const o = a.createOscillator(), g = a.createGain(), lfo = a.createOscillator(), lg = a.createGain();
+    o.type = 'sine';
+    o.frequency.setValueAtTime(130, t);
+    o.frequency.exponentialRampToValueAtTime(540, t + 0.13);
+    o.frequency.exponentialRampToValueAtTime(220, t + 0.55);
+    lfo.frequency.value = 17; lg.gain.value = 45;
+    lfo.connect(lg); lg.connect(o.frequency);
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(0.28, t + 0.02);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + 0.62);
+    o.connect(g); g.connect(a.destination);
+    o.start(t); lfo.start(t); o.stop(t + 0.65); lfo.stop(t + 0.65);
+  }
+  function quackSound() {
+    const a = audio(); if (!a) return;
+    const t = a.currentTime;
+    const o = a.createOscillator(), f = a.createBiquadFilter(), g = a.createGain();
+    o.type = 'sawtooth';
+    o.frequency.setValueAtTime(560, t);
+    o.frequency.exponentialRampToValueAtTime(340, t + 0.16);
+    f.type = 'bandpass'; f.frequency.value = 1300; f.Q.value = 2.5;
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(0.3, t + 0.015);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + 0.2);
+    o.connect(f); f.connect(g); g.connect(a.destination);
+    o.start(t); o.stop(t + 0.22);
+  }
+  soundBtn.addEventListener('click', () => {
+    soundOn = !soundOn;
+    soundBtn.setAttribute('aria-pressed', String(soundOn));
+    soundBtn.textContent = soundOn ? '소리 켜짐' : '소리 꺼짐';
+  });
+
+  /* ---------- confetti ---------- */
+  const cv = $('#confetti'), ctx = cv.getContext('2d');
+  let W = 0, H = 0;
+  const parts = [];
+  function resize() {
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    W = window.innerWidth; H = window.innerHeight;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  function spawn(x, y, vx, vy) {
+    parts.push({
+      x, y, vx, vy,
+      r: Math.random() * 6.28, vr: (Math.random() - 0.5) * 0.3,
+      w: 6 + Math.random() * 6, h: 4 + Math.random() * 6,
+      c: confettiColors[(Math.random() * confettiColors.length) | 0],
+      round: Math.random() < 0.3, wob: Math.random() * 6.28,
+    });
+  }
+  function burst(x, y, n, aim = -Math.PI / 2, spread = Math.PI * 1.1) {
+    for (let i = 0; i < n; i++) {
+      const a = aim + (Math.random() - 0.5) * spread;
+      const sp = 5 + Math.random() * 10;
+      spawn(x, y, Math.cos(a) * sp, Math.sin(a) * sp);
+    }
+  }
+  function confettiLoop() {
+    ctx.clearRect(0, 0, W, H);
+    if (!reduce && parts.length < 160 && Math.random() < 0.3) {
+      spawn(Math.random() * W, -12, (Math.random() - 0.5), 1 + Math.random() * 1.5);
+    }
+    for (let i = parts.length - 1; i >= 0; i--) {
+      const p = parts[i];
+      p.vy = Math.min(p.vy + 0.22, 3.6);
+      p.vx *= 0.985;
+      p.wob += 0.08;
+      p.x += p.vx + Math.sin(p.wob) * 0.7;
+      p.y += p.vy;
+      p.r += p.vr;
+      if (p.y > H + 20 || p.x < -40 || p.x > W + 40) { parts.splice(i, 1); continue; }
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.r);
+      ctx.fillStyle = p.c;
+      if (p.round) {
+        ctx.beginPath(); ctx.arc(0, 0, p.w / 2.4, 0, 6.283); ctx.fill();
+      } else {
+        const hh = p.h * Math.abs(Math.cos(p.wob * 1.6)) + 1;
+        ctx.fillRect(-p.w / 2, -hh / 2, p.w, hh);
+      }
+      ctx.restore();
+    }
+    requestAnimationFrame(confettiLoop);
+  }
+
+  /* ---------- runner ---------- */
+  let x = 12, dir = 1, y = 0, vy = 0, last = performance.now();
+  let pi = 0, bubbleTimer = 0, lastSay = 0, count = 0;
+
+  function say(text) {
+    const now = performance.now();
+    if (!text && now - lastSay < 1800) return;
+    lastSay = now;
+    bubble.textContent = text || phrases[pi++ % phrases.length];
+    bubble.classList.remove('show');
+    void bubble.offsetWidth;
+    bubble.classList.add('show');
+    clearTimeout(bubbleTimer);
+    bubbleTimer = setTimeout(() => bubble.classList.remove('show'), 2300);
+  }
+  function setDir(d) {
+    dir = d;
+    flip.style.transform = d < 0 ? 'scaleX(-1)' : 'none';
+    runner.classList.toggle('left', d < 0);
+  }
+  function hop(v) {
+    if (reduce) return;
+    vy = v;
+    if (y <= 0) y = 0.01;
+    slot.classList.add('air');
+  }
+  function restart(el, cls) {
+    el.classList.remove('boing', 'land');
+    void el.offsetWidth;
+    el.classList.add(cls);
+  }
+  function land() {
+    slot.classList.remove('air');
+    restart(squish, 'land');
+  }
+  function tick(now) {
+    const dt = Math.min(50, now - last) / 16.667;
+    last = now;
+    const sw = stage.clientWidth;
+    const max = Math.max(0, sw - runner.offsetWidth);
+    if (reduce) {
+      x = max / 2;
+    } else {
+      const speed = (sw < 560 ? 1.4 : 2.3) * (y > 0 ? 1.5 : 1);
+      x += dir * speed * dt;
+      if (x >= max) { x = max; setDir(-1); hop(5); say(); }
+      else if (x <= 0) { x = 0; setDir(1); hop(5); say(); }
+    }
+    if (y > 0) {
+      vy -= 0.5 * dt;
+      y += vy * dt;
+      if (y <= 0) { y = 0; vy = 0; land(); }
+    }
+    runner.style.transform = `translate3d(${x.toFixed(1)}px,0,0)`;
+    qwrap.style.transform = `translate3d(0,${(-y).toFixed(1)}px,0)`;
+    bubblePos.style.transform = `translate3d(0,${(-y).toFixed(1)}px,0)`;
+    const s = Math.max(0.35, 1 - y / 150);
+    shadow.style.transform = `scale(${s.toFixed(2)})`;
+    shadow.style.opacity = s.toFixed(2);
+    requestAnimationFrame(tick);
+  }
+
+  function popText(sx, sy, text) {
+    const el = document.createElement('span');
+    el.className = 'pop';
+    el.textContent = text;
+    el.style.left = sx + 'px';
+    el.style.top = sy + 'px';
+    el.addEventListener('animationend', () => el.remove());
+    stage.appendChild(el);
+    if (reduce) setTimeout(() => el.remove(), 900);
+  }
+
+  function celebrate(clientX, clientY) {
+    const r = stage.getBoundingClientRect();
+    hop(10.5);
+    restart(squish, 'boing');
+    burst(clientX, clientY, reduce ? 20 : 60);
+    popText(clientX - r.left, clientY - r.top, pops[(Math.random() * pops.length) | 0]);
+    boingSound();
+    say(phrases[(Math.random() * phrases.length) | 0]);
+    document.querySelectorAll('.duck').forEach((d, i) => {
+      setTimeout(() => restart(d, 'hop'), 120 + i * 110);
+    });
+    count++;
+    countEl.textContent = count;
+  }
+  function queenCenter() {
+    const q = qwrap.getBoundingClientRect();
+    return [q.left + q.width / 2, q.top + q.height * 0.35];
+  }
+
+  stage.addEventListener('click', (e) => {
+    if (e.target.closest('.duck')) return;
+    celebrate(e.clientX, e.clientY);
+  });
+  qwrap.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      celebrate(...queenCenter());
+    }
+  });
+  document.querySelectorAll('.duck').forEach((d) => {
+    d.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const r = stage.getBoundingClientRect(), b = d.getBoundingClientRect();
+      restart(d, 'hop');
+      quackSound();
+      popText(b.left - r.left + b.width / 2, b.top - r.top - 10, '꽥!');
+    });
+    d.addEventListener('animationend', (e) => { if (e.animationName === 'duckhop') d.classList.remove('hop'); });
+  });
+  $('#cheer').addEventListener('click', (e) => {
+    const b = e.currentTarget.getBoundingClientRect();
+    burst(b.left + b.width / 2, b.top, reduce ? 20 : 50);
+    celebrate(...queenCenter());
+  });
+
+  /* ---------- boot ---------- */
+  resize();
+  buildBunting();
+  window.addEventListener('resize', () => { resize(); buildBunting(); });
+  requestAnimationFrame(tick);
+  requestAnimationFrame(confettiLoop);
+  setTimeout(() => {
+    burst(0, H, reduce ? 20 : 70, -Math.PI / 3, 0.8);
+    burst(W, H, reduce ? 20 : 70, -Math.PI * 2 / 3, 0.8);
+    say('제가요?! 진짜요?!');
+  }, 350);
+  if (!reduce) setInterval(() => say(), 3600);
+})();
+</script>
+
+</body>
+</html>
